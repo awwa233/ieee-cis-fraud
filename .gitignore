@@ -1,0 +1,15 @@
+# 数据不入库（体积大 + 平台条款）
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 环境
+.venv/
+venv/
+
+# 系统
+Thumbs.db
+.DS_Store

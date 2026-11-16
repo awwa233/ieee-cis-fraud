@@ -85,6 +85,17 @@ ax.hist(a, bins=100, alpha=0.5, density=True)   # 直方图：density=True 比�
 sns.heatmap(交叉表, annot=True, fmt=".3f", cmap="Reds")         # 热力图（import seaborn as sns）
 ```
 
+## 造清单与切片（D4 补课）
+
+```python
+cols = ["a", "b"]
+for i in range(1, 15):          # range 包左不包右：1..14
+    cols.append(f"C{i}")        # f-string：数字嵌进字符串
+df[c] = df[c].astype("category")   # 转类别类型（LightGBM 认）
+X = df[cols]                       # 方括号放【列表】= 一次取多列；列表+列表=拼接
+df.sort_values("t").iloc[:n]       # 排序后按位置切前 n 行；iloc[n:] = 第 n 行到结尾；先切行再取列
+```
+
 ## 杂项常识
 
 - notebook 变量跨 cell 存活；重启内核要重跑

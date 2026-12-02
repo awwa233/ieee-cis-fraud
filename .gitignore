@@ -1,6 +1,11 @@
 # 数据不入库（体积大 + 平台条款）
 data/
 
+# 个人学习笔记（私有，不入公开仓库）
+notes/讲义/
+notes/八股.md
+notes/pandas小抄.md
+
 # Python
 __pycache__/
 *.pyc

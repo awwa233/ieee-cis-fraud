@@ -101,3 +101,4 @@ df.sort_values("t").iloc[:n]       # 排序后按位置切前 n 行；iloc[n:] =
 - notebook 变量跨 cell 存活；重启内核要重跑
 - VS Code：Ctrl+S 随手存，`Shift+Enter` 跑 cell
 - git：`git add .` 勾选 → `git commit -m "说明"` 快门；跑完就存，存了就 commit
+- **一台电脑可以住多个 Python**（本机：D:\python 完好 ✅ / anaconda base 已烂 ❌）——pip 装包进的是"终端里的 python"，notebook 用的是"VS Code 选的内核"，**装包和运行必须是同一个**。报 "compiled using NumPy 1.x" = 环境地基错榫，修烂环境不如换好内核（2026-11-29 实战）。
